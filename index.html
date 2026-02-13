@@ -41,9 +41,16 @@
             color: #888;
             margin-bottom: 2rem;
         }
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            max-width: 320px;
+            margin: 0 auto;
+        }
         a {
-            display: inline-block;
-            padding: 0.5rem 1.25rem;
+            display: block;
+            padding: 0.75rem 1.25rem;
             background: white;
             border: 1px solid #e5e5e5;
             border-radius: 8px;
@@ -63,9 +70,11 @@
         <img src="rapidsell-logo-full.png" alt="RapidSell" class="logo">
         <p class="heading">Just snap a photo - AI does the rest</p>
         <p class="subtitle">Multi-marketplace selling has never been this easy</p>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms-and-conditions.html">Terms and Conditions</a>
-        <a href="account-deletion.html">Request Account Deletion</a>
+        <div class="links">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-and-conditions.html">Terms and Conditions</a>
+            <a href="account-deletion.html">Request Account Deletion</a>
+        </div>
     </div>
 </body>
 </html>
